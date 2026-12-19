@@ -1,0 +1,7 @@
+interface:
+  display_name: "单词卡片整理"
+  short_description: "从英文句子或文章中提取生词，生成音标、释义、例句的标准单词卡片"
+  default_prompt: "使用 $vocab-card-organizer 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
